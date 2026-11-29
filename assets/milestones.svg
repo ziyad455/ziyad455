@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 574" role="img">
+  <title>Experience and achievements</title>
+  <style>
+    .paper { fill: #f4f1e8; } .ink { fill: #22251f; } .muted { fill: #50574a; }
+    .accent { fill: #53623c; } .wash { fill: #dfe3cf; } .mid { fill: #8d9b73; }
+    .rule { fill: none; stroke: #8a947a; stroke-width: 1.3; }
+    .line { fill: none; stroke: #53623c; stroke-width: 1.8; }
+    .warm { fill: #eee2cf; } .rust { fill: #85482f; }
+    .warm-rule { fill: none; stroke: #a4694b; stroke-width: 1.6; }
+    .display { font-family: Georgia, "Times New Roman", serif; }
+    .body { font-family: Arial, sans-serif; }
+    .label { font-family: monospace; letter-spacing: 1px; font-weight: bold; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #171b16; } .ink { fill: #f4f1e8; } .muted { fill: #c0c7b7; }
+      .accent { fill: #b3c297; } .wash { fill: #303a2b; } .mid { fill: #71845d; }
+      .rule { stroke: #778269; } .line { stroke: #a4b38a; }
+      .warm { fill: #30231e; } .rust { fill: #edb296; } .warm-rule { stroke: #be886c; }
+    }
+  </style>
+<rect x="0" y="0" width="640" height="574" class="paper"/>
+<text x="25" y="57" class="display ink" font-size="42" >Experience and achievements</text>
+<path d="M26 81H614" class="rule" />
+<text x="28" y="122" class="label accent" font-size="21" >PROFESSIONAL WORK</text>
+<text x="28" y="167" class="display ink" font-size="32" >King Call</text>
+<text x="333" y="167" class="body muted" font-size="25" >Full-Stack Developer</text>
+<text x="28" y="214" class="display ink" font-size="32" >INVENEO</text>
+<text x="333" y="214" class="body muted" font-size="25" >Software Engineer</text>
+<text x="28" y="259" class="display ink" font-size="30" >Earlier work</text>
+<text x="333" y="259" class="body muted" font-size="24" >Automation development</text>
+<path d="M27 286H613" class="rule" />
+<rect x="0" y="301" width="640" height="273" class="wash"/>
+<text x="28" y="341" class="label accent" font-size="21" >SELECTED MILESTONES</text>
+<path d="M320 361V553 M27 449H613" class="rule" />
+<text x="28" y="387" class="display ink" font-size="23" >Gemma 3n Impact Challenge</text>
+<text x="28" y="414" class="body muted" font-size="22" >Google DeepMind</text>
+<text x="28" y="438" class="body muted" font-size="22" >Final phase</text>
+<text x="341" y="393" class="display ink" font-size="27" >Python Data Structures</text>
+<text x="341" y="420" class="body muted" font-size="22" >Competition winner</text>
+<text x="28" y="495" class="display ink" font-size="27" >JavaScript bootcamp</text>
+<text x="28" y="522" class="body muted" font-size="22" >Instructor · CGI–ENSA</text>
+<text x="28" y="546" class="body muted" font-size="22" >Marrakech</text>
+<text x="341" y="495" class="display ink" font-size="27" >DiffShow</text>
+<text x="341" y="522" class="body muted" font-size="22" >Published on npm</text>
+</svg>
