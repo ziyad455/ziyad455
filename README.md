@@ -1,47 +1,54 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Ziyad Tber, Marrakech. Editorial masthead with my pixel-art portrait.">
+</picture>
+
 # Ziyad Tber
 
-**Software Engineer in Marrakech, Morocco.**
+**Full-Stack & AI Automation Engineer · Marrakech, Morocco**
 
-I build production web products with close attention to accessibility, performance, technical SEO, and the details users actually experience. My professional work spans frontend engineering and CMS-driven delivery; outside work, I build full-stack systems, experiment with applied AI, and create developer tools.
+I like projects that ask me to learn several things at once. Mathematics and physics first gave me a taste for working through difficult questions. Software gave me a way to put an answer in someone’s hands.
 
-[Portfolio](https://ziyadprotfilo.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ziyad-tber/) · [Email](mailto:tberziad016@gmail.com)
-
-## Engineering focus
-
-- **Product and frontend engineering:** responsive interfaces, implementation from design, debugging, QA, and production-quality delivery.
-- **Accessibility and web quality:** semantic HTML, keyboard and screen-reader behavior, WCAG-focused testing, performance, and technical SEO.
-- **Full-stack systems:** typed applications, APIs, relational data, authentication, private user content, CMS integration, and practical AI/ML work.
+Lately I’ve been thinking about a deceptively simple question: when someone sends a business a WhatsApp message, how does the agent answering it know whose records it can read?
 
 ## Selected work
 
-### Nexus Inclusion — professional work at INVENEO
+### WhatsApp AI Automation Platform
 
-I contributed to the production platform of an Irish digital accessibility company across accessible UI implementation and testing, frontend performance, technical SEO, responsive behavior, debugging, QA, and Astro/Strapi content integration. This is proprietary company work, not a personal open-source repository.
+*Independent project · In active development*
 
-### Sophia — private full-stack product
+I’m building a platform where businesses maintain their own records, an AI agent can answer customer questions from those records, and staff can take over a conversation.
 
-Sophia is a philosophy reading companion centered on focused reading, reflection, and private annotations. I am building it with React, TypeScript, Express, PostgreSQL, and Prisma, including user-owned libraries, protected PDF access and processing, reading progress, highlights, and notes.
+![Message intake passes through a webhook and connection lookup before the agent can use tools within one business.](assets/automation.svg)
 
-The system preserves the original PDF for reading while separately deriving pages, chapters, and chunks. That structure is the foundation for contextual AI work still in development; it is not presented as a completed AI product. The source repository is private.
+Many businesses share one Mastra agent. The interesting decision was **where to establish identity**. My application verifies the incoming webhook signature and looks up the WhatsApp connection. That gives it the business context before the agent sees the message. The tools carry that context into PostgreSQL queries, so a customer asking for a price gets an answer grounded in the right catalog.
 
-### Tamazight MultiLingo — team AI/ML work
+[Explore the source](https://github.com/ziyad455/whatsapp-automation) · [Read the tenant isolation design](https://github.com/ziyad455/whatsapp-automation/blob/main/docs/architecture/multi-tenancy.md)
 
-I contributed under the guidance of a senior AI/ML engineer to a team project created for the Google DeepMind Gemma 3n Hackathon. My work touched model and dataset experimentation, fine-tuning and LoRA research, evaluation and integration, and the React Native product and on-device deployment constraints for multilingual Tamazight translation.
+### Tamazight MultiLingo
 
-[Team repository](https://github.com/mindful-ai-dude/v3.6-Tamazight_MultiLingo_App) · [Models and datasets](https://huggingface.co/tamazightdev)
+*Team project · Final phase of the Google DeepMind Gemma 3n Impact Challenge*
 
-### DiffShow — open-source developer tooling
+![Tamazight written in Tifinagh, ⵜⴰⵎⴰⵣⵉⵖⵜ, and in Latin script.](assets/tamazight.svg)
 
-DiffShow is an offline TypeScript CLI I built to turn local Git changes or differences between refs into self-contained HTML or Markdown review reports. It includes changed-file navigation, before-and-after views, line numbers, unified patches, binary metadata, responsive and accessible controls, and light/dark support—without accounts, telemetry, or source-code uploads.
+After the 2023 earthquake in Morocco, language barriers made it harder for rescue workers and Tamazight speakers to communicate. Our team explored what a translation app could offer someone holding a phone with little or no connectivity.
 
-[View the source](https://github.com/ziyad455/diffshow) · [Install from npm](https://www.npmjs.com/package/diffshow)
+I researched AI approaches and contributed to the application. Working alongside an experienced AI engineer gave me hands-on exposure to model fine-tuning and a closer look at what it takes to bring translation onto a phone.
 
-## Working toolkit
+[Explore the team’s app](https://github.com/mindful-ai-dude/v3.6-Tamazight_MultiLingo_App) · [Team models and datasets](https://huggingface.co/tamazightdev)
 
-**Core:** TypeScript, JavaScript, React, Astro, Node.js, Express, PostgreSQL, Prisma, Strapi
+## Engineering practice
 
-**Also used:** Python, PHP, Laravel, React Native, SQLite, MySQL, Hugging Face, LangChain, Docker, Linux
+![Four connected areas of my practice: interfaces, services, relational data, and automation.](assets/practice.svg)
 
-**Engineering areas:** web accessibility, WCAG, responsive UI, web performance, technical SEO, CMS integration, AI evaluation, retrieval, and context engineering
+I work primarily in **TypeScript and JavaScript**, building interfaces in **React**, services in **Node.js**, and data models in **PostgreSQL**. My independent work brings those layers together with **AI agents and workflow automation**.
 
-[Browse more public repositories](https://github.com/ziyad455?tab=repositories)
+At **King Call**, I work as a full-stack developer across web and mobile applications. At **INVENEO**, I contributed to **Nexus Inclusion**, working on accessible interfaces, performance, technical SEO, and the connection between Astro and Strapi. Earlier automation work involved connecting APIs to reduce repetitive internal tasks.
+
+## A few other things I’ve done
+
+I taught JavaScript at a **CGI–ENSA Marrakech** bootcamp, helping students work through the DOM and debug their own programs. I also won a **Python Data Structures competition** and published **DiffShow**, an open-source CLI that turns Git changes into a review report you can open offline. [DiffShow on npm](https://www.npmjs.com/package/diffshow)
+
+♞ Away from the keyboard, there’s chess, literature, and philosophy. I enjoy the chance to spend time with a difficult position or an unfamiliar point of view.
+
+[Portfolio](https://ziyadprotfilo.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ziyad-tber/) · [Email me](mailto:tberziad016@gmail.com)
