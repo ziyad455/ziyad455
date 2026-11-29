@@ -1,23 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 695" role="img">
   <title>WhatsApp AI Automation Platform</title>
   <style>
-    .paper { fill: #f4f1e8; } .ink { fill: #22251f; } .muted { fill: #50574a; }
-    .accent { fill: #53623c; } .wash { fill: #dfe3cf; } .mid { fill: #8d9b73; }
-    .rule { fill: none; stroke: #8a947a; stroke-width: 1.3; }
-    .line { fill: none; stroke: #53623c; stroke-width: 1.8; }
-    .warm { fill: #eee2cf; } .rust { fill: #85482f; }
-    .warm-rule { fill: none; stroke: #a4694b; stroke-width: 1.6; }
+    .ink { fill: #1f2328; }
+    .muted { fill: #656d76; }
+    .accent { fill: #687451; }
+    .surface { fill: #f6f8fa; }
+    .rule { fill: none; stroke: #d0d7de; stroke-width: 1.3; }
+    .line { fill: none; stroke: #687451; stroke-width: 1.8; }
+    .wash { fill: #687451; fill-opacity: .22; }
+    .mid { fill: #687451; fill-opacity: .65; }
     .display { font-family: Georgia, "Times New Roman", serif; }
     .body { font-family: Arial, sans-serif; }
     .label { font-family: monospace; letter-spacing: 1px; font-weight: bold; }
     @media (prefers-color-scheme: dark) {
-      .paper { fill: #171b16; } .ink { fill: #f4f1e8; } .muted { fill: #c0c7b7; }
-      .accent { fill: #b3c297; } .wash { fill: #303a2b; } .mid { fill: #71845d; }
-      .rule { stroke: #778269; } .line { stroke: #a4b38a; }
-      .warm { fill: #30231e; } .rust { fill: #edb296; } .warm-rule { stroke: #be886c; }
+      .ink { fill: #e6edf3; }
+      .muted { fill: #8b949e; }
+      .accent { fill: #a4b38a; }
+      .surface { fill: #161b22; }
+      .rule { stroke: #30363d; }
+      .line { stroke: #a4b38a; }
+      .wash, .mid { fill: #a4b38a; }
     }
   </style>
-<rect x="0" y="0" width="640" height="695" class="paper"/>
 <text x="25" y="48" class="display ink" font-size="36">Selected projects</text>
 <path d="M27 67H613" class="rule"/>
 <g transform="translate(0 51)">
@@ -26,7 +30,7 @@
 <text x="24" y="151" class="display ink" font-size="49" >Automation Platform</text>
 <text x="27" y="194" class="body muted" font-size="25" >An agent answers customer questions from</text>
 <text x="27" y="224" class="body muted" font-size="25" >business records. Staff can take over.</text>
-<rect x="25" y="248" width="590" height="330" class="wash"/>
+<rect x="25" y="248" width="590" height="330" class="surface"/>
 <path d="M62 288V436H116V536" class="line" />
 <path d="M105 412H590V560H105Z" class="line" stroke-dasharray="5 4"/>
 <text x="135" y="443" class="label accent" font-size="20" >ONE BUSINESS</text>
