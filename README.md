@@ -1,5 +1,3 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Ziyad Tber. Full-Stack &amp; AI Automation Engineer. Marrakech, Morocco. I build software for the work between systems."></picture>
-
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><img src="assets/heading-projects-light.svg" width="95" height="46" alt="Projects"></picture></h2>
 
 <a href="https://github.com/ziyad455/whatsapp-automation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-whatsapp-dark.svg"><img src="assets/projects-whatsapp-light.svg" width="366" height="38" alt="WhatsApp AI Automation: AI customer agent"></picture></a><br>
@@ -17,5 +15,4 @@
 
 <a href="https://ziyadtber.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" width="86" height="30" alt="Portfolio"></picture></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/ziyad-tber/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="86" height="30" alt="LinkedIn"></picture></a>&nbsp;&nbsp;&nbsp;
-<a href="mailto:tberziad016@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="63" height="30" alt="Email"></picture></a>&nbsp;&nbsp;&nbsp;
-<a href="https://ratings.fide.com/profile/9081925"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-fide-dark.svg"><img src="assets/link-fide-light.svg" width="109" height="30" alt="FIDE Profile"></picture></a>
+<a href="mailto:tberziad016@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="63" height="30" alt="Email"></picture></a>
