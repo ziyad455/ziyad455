@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 88" width="900" height="88" role="img" aria-label="rscode. Run CI checks when a build input is moved to docs. Merged pull request.">
+<title>rscode. Run CI checks when a build input is moved to docs. Merged pull request.</title>
+
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0" spreadMethod="repeat"><stop offset="0.000" stop-color="#06D6A0"/><stop offset="0.500" stop-color="#4CC9F0"/><stop offset="1.000" stop-color="#06D6A0"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.ring{animation:r 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes r{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.1);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="2" y="2" width="896" height="84" rx="18" fill="#120f2e" stroke="url(#g)" stroke-width="2.5"/>
+<circle class="ring" cx="44" cy="44" r="11" fill="none" stroke="#06D6A0" stroke-width="2"/>
+<circle cx="44" cy="44" r="8" fill="url(#g)"/>
+<text x="74" y="51" font-size="22" font-weight="800" fill="#fff">rscode</text>
+<text x="238" y="50" font-size="16" fill="#cfcbee">Run CI checks when a build input is moved to docs</text>
+<rect x="772" y="29" width="100" height="30" rx="15" fill="#06D6A0" opacity=".18"/>
+<text x="822" y="49" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="2" fill="#06D6A0">MERGED</text>
+</svg>

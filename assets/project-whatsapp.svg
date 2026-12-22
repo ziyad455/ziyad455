@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180" width="440" height="180" role="img" aria-label="WhatsApp AI Automation. AI customer agent. View repository.">
+<title>WhatsApp AI Automation. AI customer agent. View repository.</title>
+
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0" spreadMethod="repeat"><stop offset="0.000" stop-color="#06D6A0"/><stop offset="0.500" stop-color="#4CC9F0"/><stop offset="1.000" stop-color="#06D6A0"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1 0" dur="4s" repeatCount="indefinite"/></linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="30"/></filter>
+<clipPath id="r"><rect x="2" y="2" width="436" height="176" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.glow{animation:p 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes p{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.35);opacity:.9}}
+.arr{animation:n 1.4s ease-in-out infinite}
+@keyframes n{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#r)">
+<rect width="440" height="180" fill="#120f2e"/>
+<circle class="glow" cx="390" cy="30" r="70" fill="#06D6A0" filter="url(#blur)"/>
+<circle class="glow" style="animation-delay:-2.5s" cx="40" cy="190" r="50" fill="#4CC9F0" filter="url(#blur)"/>
+</g>
+<rect x="2" y="2" width="436" height="176" rx="20" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+<text x="30" y="46" font-size="13" font-weight="800" letter-spacing="3" fill="url(#g)">01</text>
+<text x="30" y="88" font-size="25" font-weight="800" fill="#fff">WhatsApp AI Automation</text>
+<text x="30" y="118" font-size="16" fill="#cfcbee">AI customer agent</text>
+<text x="30" y="154" font-size="13" font-weight="700" letter-spacing="1" fill="#06D6A0">VIEW REPOSITORY</text>
+<path class="arr" d="M168 149.5h16m-6-5.5 6 5.5-6 5.5" fill="none" stroke="#06D6A0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
